@@ -1,0 +1,52 @@
+body{
+    background-color: rgb(213, 213, 241);
+    color: rgb(9, 46, 46); font-family:
+
+
+}
+.box{
+    background-color: rgb(122, 172, 172);
+    text-align: center;
+    font-family: arial;
+    margin: 5;
+    font-size: 20   ;
+    padding: 5px;
+      box-shadow: 5px 5px 10px gray;
+}
+
+
+hr {
+  border: 1px solid #3f078d;
+}
+ol {
+  list-style-type: decimal;
+  font-weight: bold;
+}
+
+ul li, ol li {
+  margin-bottom: 8px;
+}
+dt {
+  font-weight: bold;
+  color: #0e2d30;
+}
+
+
+.about {
+  border: 2px solid #9b7bd1;
+  border-radius: 10px;
+  padding: 10px 15px;
+  margin: 15px 0;
+}
+
+
+blockquote {
+ 
+  border-left: 5px dashed #9b7bd1;
+  border-radius: 8px;
+  padding: 10px;
+  margin: 15px 0;
+  text-align: center;
+  font-style: italic;
+}
+
